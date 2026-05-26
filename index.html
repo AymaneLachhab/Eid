@@ -1,0 +1,1697 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>عيد الأضحى المبارك 🌙</title>
+  <meta name="description" content="عيد أضحى مبارك – أذكار وأدعية يوم عرفة" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400;600;700&family=Scheherazade+New:wght@400;700&family=IM+Fell+English:ital@0;1&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ══════════════════════════════════════
+       ROYAL VARIABLES
+    ══════════════════════════════════════ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --royal-purple:   #1a0a2e;
+      --deep-plum:      #2d0a3e;
+      --midnight:       #0d0118;
+      --gold:           #c9a84c;
+      --gold-bright:    #f0d080;
+      --gold-dark:      #7a6020;
+      --gold-shine:     #ffe49e;
+      --crimson:        #7b1a2e;
+      --ivory:          #f8f0dc;
+      --ivory-dim:      rgba(248,240,220,.7);
+      --shadow-deep:    0 12px 50px rgba(0,0,0,.8);
+      --glow-gold:      0 0 40px rgba(201,168,76,.4);
+      --glow-bright:    0 0 80px rgba(201,168,76,.6);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Cormorant Garamond', serif;
+      background: var(--midnight);
+      color: var(--ivory);
+      overflow-x: hidden;
+      min-height: 100vh;
+      position: relative;
+    }
+
+    /* ══════════════════════════════════════
+       ANIMATED BACKGROUND CANVAS
+    ══════════════════════════════════════ */
+    #canvas-bg {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    /* ══════════════════════════════════════
+       VELVET TEXTURE OVERLAY
+    ══════════════════════════════════════ */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      background:
+        repeating-linear-gradient(
+          45deg,
+          rgba(255,255,255,.005) 0px,
+          rgba(255,255,255,.005) 1px,
+          transparent 1px,
+          transparent 8px
+        ),
+        radial-gradient(ellipse 120% 80% at 50% 0%, rgba(45,10,62,.6) 0%, transparent 60%),
+        radial-gradient(ellipse 80% 60% at 20% 100%, rgba(123,26,46,.2) 0%, transparent 50%),
+        radial-gradient(ellipse 80% 60% at 80% 100%, rgba(26,10,46,.3) 0%, transparent 50%);
+      pointer-events: none;
+    }
+
+    /* ══════════════════════════════════════
+       WRAPPER
+    ══════════════════════════════════════ */
+    .wrapper {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* ══════════════════════════════════════
+       ROYAL ORNAMENT HELPERS
+    ══════════════════════════════════════ */
+    .royal-line {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      width: 100%;
+      max-width: 500px;
+      margin: 0 auto 24px;
+    }
+
+    .royal-line::before,
+    .royal-line::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+
+    .royal-line span {
+      color: var(--gold);
+      font-size: 16px;
+      letter-spacing: 6px;
+      white-space: nowrap;
+    }
+
+    .divider-ornate {
+      text-align: center;
+      color: var(--gold);
+      font-size: 22px;
+      letter-spacing: 12px;
+      margin: 24px 0;
+      text-shadow: 0 0 20px rgba(201,168,76,.5);
+    }
+
+    /* ══════════════════════════════════════
+       CORNER FILIGREE
+    ══════════════════════════════════════ */
+    .filigree-frame {
+      position: relative;
+      width: 90%;
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .filigree-frame::before,
+    .filigree-frame::after,
+    .filigree-frame .corner-br,
+    .filigree-frame .corner-bl {
+      content: '';
+      position: absolute;
+      width: 55px;
+      height: 55px;
+      pointer-events: none;
+    }
+
+    .filigree-frame::before {
+      top: -4px; left: -4px;
+      border-top: 2px solid var(--gold);
+      border-left: 2px solid var(--gold);
+    }
+
+    .filigree-frame::after {
+      top: -4px; right: -4px;
+      border-top: 2px solid var(--gold);
+      border-right: 2px solid var(--gold);
+    }
+
+    .filigree-frame .corner-br {
+      bottom: -4px; right: -4px;
+      border-bottom: 2px solid var(--gold);
+      border-right: 2px solid var(--gold);
+    }
+
+    .filigree-frame .corner-bl {
+      bottom: -4px; left: -4px;
+      border-bottom: 2px solid var(--gold);
+      border-left: 2px solid var(--gold);
+    }
+
+    /* ══════════════════════════════════════
+       HERO SECTION
+    ══════════════════════════════════════ */
+    .hero {
+      min-height: 100vh;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 60px 24px 40px;
+      position: relative;
+    }
+
+    /* Floating particles */
+    .particle {
+      position: fixed;
+      pointer-events: none;
+      border-radius: 50%;
+      animation: drift linear infinite;
+      opacity: 0;
+      z-index: 1;
+    }
+
+    @keyframes drift {
+      0%   { transform: translateY(100vh) rotate(0deg) scale(.5); opacity: 0; }
+      10%  { opacity: .8; }
+      90%  { opacity: .3; }
+      100% { transform: translateY(-15vh) rotate(540deg) scale(1.2); opacity: 0; }
+    }
+
+    /* Crown */
+    .crown-wrap {
+      position: relative;
+      margin-bottom: 30px;
+      animation: crown-float 4s ease-in-out infinite;
+    }
+
+    @keyframes crown-float {
+      0%, 100% { transform: translateY(0); filter: drop-shadow(0 0 18px rgba(201,168,76,.7)); }
+      50%       { transform: translateY(-8px); filter: drop-shadow(0 0 38px rgba(201,168,76,1)); }
+    }
+
+    .crown-svg { width: 100px; height: 70px; }
+
+    /* Royal crest badge */
+    .crest {
+      font-size: 52px;
+      display: block;
+      margin-bottom: 10px;
+      animation: crest-pulse 3s ease-in-out infinite alternate;
+    }
+
+    @keyframes crest-pulse {
+      from { filter: drop-shadow(0 0 8px rgba(201,168,76,.4)); }
+      to   { filter: drop-shadow(0 0 30px rgba(201,168,76,.9)); }
+    }
+
+    /* Main Arabic title */
+    .royal-title {
+      font-family: 'Scheherazade New', serif;
+      font-size: clamp(3rem, 9vw, 6.5rem);
+      font-weight: 700;
+      color: var(--gold-bright);
+      text-shadow:
+        0 0 40px rgba(201,168,76,.8),
+        0 0 80px rgba(201,168,76,.4),
+        0 4px 8px rgba(0,0,0,.7);
+      line-height: 1.1;
+      animation: title-reveal 1.4s cubic-bezier(.22,1,.36,1) both;
+      margin-bottom: 8px;
+    }
+
+    @keyframes title-reveal {
+      from { opacity: 0; transform: translateY(-50px) scale(.85); letter-spacing: .5em; }
+      to   { opacity: 1; transform: translateY(0) scale(1); letter-spacing: normal; }
+    }
+
+    /* English sub */
+    .royal-sub {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(.8rem, 2vw, 1.05rem);
+      color: var(--gold);
+      letter-spacing: 6px;
+      text-transform: uppercase;
+      animation: title-reveal 1s .4s both;
+      margin-bottom: 36px;
+      direction: ltr;
+    }
+
+    /* Recipient badge – princess style */
+    .princess-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 16px;
+      position: relative;
+      margin-bottom: 44px;
+      animation: title-reveal .9s .7s both;
+    }
+
+    .princess-badge::before,
+    .princess-badge::after {
+      content: '⸻';
+      color: var(--gold);
+      opacity: .6;
+      font-size: 1.2rem;
+    }
+
+    .princess-badge .name-block {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .princess-badge .label {
+      font-family: 'Cinzel', serif;
+      font-size: .65rem;
+      color: var(--gold);
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      direction: ltr;
+    }
+
+    .princess-badge .name {
+      font-family: 'Cinzel Decorative', serif;
+      font-size: clamp(1.1rem, 3vw, 1.7rem);
+      color: var(--gold-bright);
+      text-shadow: 0 0 20px rgba(201,168,76,.6);
+      direction: ltr;
+      white-space: nowrap;
+    }
+
+    /* Main message card – royal scroll */
+    .scroll-card {
+      width: 90%;
+      max-width: 720px;
+      background:
+        linear-gradient(160deg, rgba(45,10,62,.85), rgba(13,1,24,.9));
+      border: 1px solid rgba(201,168,76,.35);
+      border-radius: 4px;
+      padding: 50px 55px;
+      position: relative;
+      box-shadow: var(--shadow-deep), var(--glow-gold), inset 0 0 60px rgba(0,0,0,.5);
+      animation: card-rise 1.1s .9s both;
+      overflow: hidden;
+    }
+
+    @keyframes card-rise {
+      from { opacity: 0; transform: translateY(50px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Watermark fleur */
+    .scroll-card::before {
+      content: '⚜';
+      position: absolute;
+      font-size: 280px;
+      color: rgba(201,168,76,.04);
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%,-50%);
+      pointer-events: none;
+      font-family: serif;
+    }
+
+    /* Top + bottom border lines on card */
+    .scroll-card::after {
+      content: '';
+      position: absolute;
+      top: 14px; left: 14px; right: 14px; bottom: 14px;
+      border: 1px solid rgba(201,168,76,.12);
+      border-radius: 2px;
+      pointer-events: none;
+    }
+
+    .scroll-card p {
+      font-family: 'Scheherazade New', serif;
+      font-size: clamp(1.15rem, 2.5vw, 1.5rem);
+      line-height: 2.3;
+      color: var(--ivory);
+      text-align: center;
+      direction: rtl;
+      position: relative;
+      z-index: 1;
+    }
+
+    .scroll-card .highlight {
+      color: var(--gold-bright);
+      font-size: 1.15em;
+    }
+
+    .eid-adha-icons {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      margin-top: 28px;
+      font-size: 2rem;
+      animation: icons-pop .8s 1.5s both;
+    }
+
+    @keyframes icons-pop {
+      from { opacity: 0; transform: scale(.5); }
+      to   { opacity: 1; transform: scale(1); }
+    }
+
+    .eid-adha-icons span {
+      display: inline-block;
+      animation: icon-swing 3s ease-in-out infinite alternate;
+    }
+
+    .eid-adha-icons span:nth-child(1) { animation-delay: 0s; }
+    .eid-adha-icons span:nth-child(2) { animation-delay: .4s; }
+    .eid-adha-icons span:nth-child(3) { animation-delay: .8s; }
+    .eid-adha-icons span:nth-child(4) { animation-delay: 1.2s; }
+    .eid-adha-icons span:nth-child(5) { animation-delay: 1.6s; }
+
+    @keyframes icon-swing {
+      from { transform: translateY(0) rotate(-3deg); }
+      to   { transform: translateY(-6px) rotate(3deg); }
+    }
+
+    /* Scroll down cue */
+    .scroll-cue {
+      margin-top: 52px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      animation: bounce-cue 2.2s ease-in-out infinite;
+      color: var(--gold);
+    }
+
+    .scroll-cue .cue-text {
+      font-family: 'Cinzel', serif;
+      font-size: .7rem;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      direction: ltr;
+    }
+
+    .scroll-cue .cue-arrow {
+      font-size: 1.4rem;
+      opacity: .7;
+    }
+
+    @keyframes bounce-cue {
+      0%, 100% { transform: translateY(0); opacity: .7; }
+      50%       { transform: translateY(10px); opacity: 1; }
+    }
+
+    /* ══════════════════════════════════════
+       TAKBEER BANNER – EID AL-ADHA
+    ══════════════════════════════════════ */
+    .takbeer-banner {
+      width: 100%;
+      background: linear-gradient(90deg, transparent, rgba(201,168,76,.08), rgba(201,168,76,.16), rgba(201,168,76,.08), transparent);
+      border-top: 1px solid rgba(201,168,76,.25);
+      border-bottom: 1px solid rgba(201,168,76,.25);
+      padding: 22px 0;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .takbeer-scroll {
+      display: inline-flex;
+      gap: 60px;
+      white-space: nowrap;
+      animation: marquee 18s linear infinite;
+      font-family: 'Scheherazade New', serif;
+      font-size: clamp(1rem, 2.5vw, 1.4rem);
+      color: var(--gold-bright);
+      letter-spacing: 2px;
+    }
+
+    @keyframes marquee {
+      from { transform: translateX(0); }
+      to   { transform: translateX(-50%); }
+    }
+
+    /* ══════════════════════════════════════
+       SECTION SHARED
+    ══════════════════════════════════════ */
+    section {
+      width: 100%;
+      max-width: 880px;
+      padding: 80px 24px;
+      margin: 0 auto;
+    }
+
+    .sec-header {
+      text-align: center;
+      margin-bottom: 52px;
+    }
+
+    .sec-header h2 {
+      font-family: 'Scheherazade New', serif;
+      font-size: clamp(1.8rem, 5vw, 3rem);
+      color: var(--gold-bright);
+      text-shadow: 0 0 30px rgba(201,168,76,.5);
+      margin-bottom: 6px;
+    }
+
+    .sec-header .en-sub {
+      font-family: 'Cinzel', serif;
+      font-size: .72rem;
+      letter-spacing: 5px;
+      color: var(--gold);
+      text-transform: uppercase;
+      direction: ltr;
+    }
+
+    .sec-header .ornament {
+      font-size: 1.2rem;
+      color: var(--gold);
+      letter-spacing: 10px;
+      display: block;
+      margin-top: 14px;
+      opacity: .7;
+    }
+
+    /* ══════════════════════════════════════
+       ADKAR CARDS – Royal Scroll Style
+    ══════════════════════════════════════ */
+    .adkar-grid {
+      display: grid;
+      gap: 24px;
+    }
+
+    .adkar-card {
+      position: relative;
+      background: linear-gradient(145deg, rgba(45,10,62,.6), rgba(13,1,24,.7));
+      border: 1px solid rgba(201,168,76,.22);
+      border-radius: 3px;
+      padding: 36px 44px 36px;
+      box-shadow: 0 6px 30px rgba(0,0,0,.5);
+      overflow: hidden;
+      transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease;
+      cursor: default;
+    }
+
+    .adkar-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at var(--mx,50%) var(--my,50%), rgba(201,168,76,.07), transparent 65%);
+      pointer-events: none;
+      transition: background .2s;
+    }
+
+    /* Royal corner ornaments per card */
+    .adkar-card::after {
+      content: '❧';
+      position: absolute;
+      bottom: 10px;
+      right: 16px;
+      font-size: 1.4rem;
+      color: rgba(201,168,76,.18);
+      pointer-events: none;
+    }
+
+    .adkar-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 16px 50px rgba(0,0,0,.6), var(--glow-gold);
+      border-color: rgba(201,168,76,.45);
+    }
+
+    /* Card type badge */
+    .card-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-family: 'Cinzel', serif;
+      font-size: .65rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--midnight);
+      background: linear-gradient(90deg, var(--gold-dark), var(--gold), var(--gold-dark));
+      border-radius: 2px;
+      padding: 5px 16px;
+      margin-bottom: 22px;
+    }
+
+    /* Big watermark number */
+    .card-num {
+      position: absolute;
+      top: 12px;
+      left: 18px;
+      font-family: 'Cinzel Decorative', serif;
+      font-size: 3.5rem;
+      color: rgba(201,168,76,.08);
+      pointer-events: none;
+      line-height: 1;
+    }
+
+    .card-arabic {
+      font-family: 'Scheherazade New', serif;
+      font-size: clamp(1.3rem, 3vw, 1.75rem);
+      color: var(--ivory);
+      line-height: 2.1;
+      direction: rtl;
+      text-align: right;
+      margin-bottom: 18px;
+    }
+
+    .card-latin {
+      font-family: 'IM Fell English', serif;
+      font-style: italic;
+      font-size: .84rem;
+      color: rgba(248,240,220,.45);
+      direction: ltr;
+      text-align: left;
+      margin-bottom: 12px;
+      line-height: 1.6;
+    }
+
+    .card-meaning {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: .95rem;
+      color: rgba(201,168,76,.85);
+      direction: ltr;
+      text-align: left;
+      line-height: 1.75;
+      border-top: 1px solid rgba(201,168,76,.15);
+      padding-top: 14px;
+    }
+
+    .card-repeat {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 14px;
+      background: rgba(201,168,76,.1);
+      border: 1px solid rgba(201,168,76,.2);
+      border-radius: 2px;
+      padding: 5px 16px;
+      font-family: 'Cinzel', serif;
+      font-size: .68rem;
+      letter-spacing: 2px;
+      color: var(--gold);
+    }
+
+    .copy-btn {
+      position: absolute;
+      bottom: 14px;
+      left: 14px;
+      background: rgba(201,168,76,.12);
+      border: 1px solid rgba(201,168,76,.28);
+      border-radius: 2px;
+      padding: 6px 14px;
+      font-family: 'Cinzel', serif;
+      font-size: .6rem;
+      letter-spacing: 2px;
+      color: var(--gold);
+      cursor: pointer;
+      transition: all .2s;
+      text-transform: uppercase;
+      direction: ltr;
+    }
+
+    .copy-btn:hover {
+      background: rgba(201,168,76,.22);
+      border-color: var(--gold);
+      color: var(--gold-bright);
+    }
+
+    .copy-btn.copied { color: #6fcf97; border-color: #6fcf97; }
+
+    /* ══════════════════════════════════════
+       EID AL-ADHA SPECIAL SECTION
+    ══════════════════════════════════════ */
+    .adha-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+      margin-top: 10px;
+    }
+
+    .adha-fact {
+      background: linear-gradient(145deg, rgba(45,10,62,.55), rgba(13,1,24,.65));
+      border: 1px solid rgba(201,168,76,.2);
+      border-radius: 3px;
+      padding: 28px 24px;
+      text-align: center;
+      transition: transform .3s, box-shadow .3s;
+    }
+
+    .adha-fact:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 40px rgba(0,0,0,.5), var(--glow-gold);
+    }
+
+    .adha-fact .fact-icon { font-size: 2.6rem; margin-bottom: 14px; display: block; }
+
+    .adha-fact h3 {
+      font-family: 'Scheherazade New', serif;
+      font-size: 1.2rem;
+      color: var(--gold-bright);
+      margin-bottom: 10px;
+    }
+
+    .adha-fact p {
+      font-size: .88rem;
+      color: var(--ivory-dim);
+      line-height: 1.75;
+      direction: ltr;
+    }
+
+    /* ══════════════════════════════════════
+       DU'A ARAFAH – highlighted royal card
+    ══════════════════════════════════════ */
+    .arafah-card {
+      position: relative;
+      background: linear-gradient(145deg, rgba(30,60,15,.65), rgba(13,1,24,.75));
+      border: 1px solid rgba(120,200,80,.3);
+      border-radius: 3px;
+      padding: 44px 50px;
+      text-align: center;
+      box-shadow: 0 8px 40px rgba(0,0,0,.6), 0 0 60px rgba(80,160,40,.12);
+      overflow: hidden;
+      margin-bottom: 24px;
+    }
+
+    .arafah-card::before {
+      content: '☘';
+      position: absolute;
+      font-size: 300px;
+      color: rgba(80,160,40,.04);
+      top: 50%; left: 50%;
+      transform: translate(-50%,-50%);
+      pointer-events: none;
+    }
+
+    .arafah-main {
+      font-family: 'Scheherazade New', serif;
+      font-size: clamp(1.5rem, 4vw, 2.2rem);
+      color: var(--gold-bright);
+      line-height: 2.2;
+      direction: rtl;
+      text-shadow: 0 0 30px rgba(201,168,76,.5);
+      margin-bottom: 20px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .arafah-hadith {
+      font-family: 'IM Fell English', serif;
+      font-style: italic;
+      font-size: .9rem;
+      color: rgba(120,200,80,.85);
+      direction: ltr;
+      margin-top: 16px;
+      line-height: 1.7;
+    }
+
+    /* ══════════════════════════════════════
+       TASBEEH COUNTER — INFINITE / iPHONE
+    ══════════════════════════════════════ */
+    .tasbeeh-wrap {
+      text-align: center;
+    }
+
+    /* Outer glow ring (decorative only) */
+    .tasbeeh-ring {
+      position: relative;
+      width: min(260px, 70vw);
+      height: min(260px, 70vw);
+      margin: 0 auto 28px;
+    }
+
+    .tasbeeh-svg {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+
+    .tasbeeh-circle-deco {
+      fill: none;
+      stroke: rgba(201,168,76,.12);
+      stroke-width: 2;
+    }
+
+    /* The actual tap button – very large for finger */
+    .tasbeeh-btn {
+      position: absolute;
+      inset: 14px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 38% 32%,
+        rgba(80,20,110,.95) 0%,
+        rgba(26,10,46,.98) 60%,
+        rgba(13,1,24,1) 100%);
+      border: 2px solid rgba(201,168,76,.55);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow:
+        0 0 0 1px rgba(201,168,76,.15),
+        0 0 40px rgba(201,168,76,.35),
+        0 10px 40px rgba(0,0,0,.7);
+      /* iPhone touch optimizations */
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+      -webkit-user-select: none;
+      user-select: none;
+      transition: transform .1s ease, box-shadow .15s ease;
+      outline: none;
+    }
+
+    .tasbeeh-btn:active,
+    .tasbeeh-btn.tapped {
+      transform: scale(.88);
+      box-shadow:
+        0 0 0 1px rgba(201,168,76,.3),
+        0 0 70px rgba(201,168,76,.7),
+        0 4px 20px rgba(0,0,0,.6);
+    }
+
+    .tasbeeh-num {
+      font-family: 'Cinzel Decorative', serif;
+      font-size: clamp(2.8rem, 12vw, 4rem);
+      color: var(--gold-bright);
+      line-height: 1;
+      text-shadow: 0 0 20px rgba(201,168,76,.6);
+      transition: transform .08s ease;
+    }
+
+    .tasbeeh-num.bump {
+      transform: scale(1.18);
+    }
+
+    .tasbeeh-tap {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(.55rem, 2vw, .7rem);
+      letter-spacing: 3px;
+      color: rgba(201,168,76,.6);
+      text-transform: uppercase;
+      margin-top: 6px;
+    }
+
+    .tasbeeh-word {
+      font-family: 'Scheherazade New', serif;
+      font-size: clamp(1.5rem, 5vw, 2rem);
+      color: var(--gold-bright);
+      margin: 4px 0 22px;
+      text-shadow: 0 0 16px rgba(201,168,76,.4);
+      min-height: 2.5rem;
+      transition: opacity .25s;
+    }
+
+    /* milestone flash ring */
+    @keyframes milestone-ring {
+      0%   { box-shadow: 0 0 0 0 rgba(201,168,76,.8), 0 0 40px rgba(201,168,76,.4); }
+      60%  { box-shadow: 0 0 0 30px rgba(201,168,76,0), 0 0 80px rgba(201,168,76,.6); }
+      100% { box-shadow: 0 0 0 0 rgba(201,168,76,0), 0 0 40px rgba(201,168,76,.35); }
+    }
+
+    .tasbeeh-btn.milestone {
+      animation: milestone-ring .6s ease forwards;
+    }
+
+    .tasbeeh-controls {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 4px;
+    }
+
+    .tasbeeh-controls select,
+    .tasbeeh-controls button {
+      background: rgba(45,10,62,.7);
+      border: 1px solid rgba(201,168,76,.35);
+      color: var(--ivory);
+      /* large enough for finger on iPhone */
+      padding: 14px 22px;
+      min-height: 48px;
+      font-family: 'Cinzel', serif;
+      font-size: .72rem;
+      letter-spacing: 2px;
+      cursor: pointer;
+      outline: none;
+      border-radius: 2px;
+      transition: all .2s;
+      text-transform: uppercase;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .tasbeeh-controls select:hover,
+    .tasbeeh-controls button:hover {
+      border-color: var(--gold);
+      color: var(--gold-bright);
+    }
+
+    .milestone-chips {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 18px;
+    }
+
+    .m-chip {
+      font-family: 'Cinzel', serif;
+      font-size: .62rem;
+      letter-spacing: 2px;
+      padding: 5px 14px;
+      border: 1px solid rgba(201,168,76,.2);
+      border-radius: 2px;
+      color: rgba(201,168,76,.45);
+      background: rgba(201,168,76,.05);
+      transition: all .3s;
+    }
+
+    .m-chip.reached {
+      border-color: var(--gold);
+      color: var(--gold-bright);
+      background: rgba(201,168,76,.15);
+      box-shadow: 0 0 12px rgba(201,168,76,.3);
+    }
+
+    .total-info {
+      margin-top: 14px;
+      font-family: 'Cinzel', serif;
+      font-size: .65rem;
+      letter-spacing: 3px;
+      color: rgba(201,168,76,.4);
+      direction: ltr;
+    }
+
+    /* ══════════════════════════════════════
+       CLOSING ROYAL CARD
+    ══════════════════════════════════════ */
+    .closing-card {
+      width: 90%;
+      max-width: 720px;
+      margin: 0 auto;
+      background: linear-gradient(145deg, rgba(45,10,62,.75), rgba(13,1,24,.85));
+      border: 1px solid rgba(201,168,76,.3);
+      padding: 52px 56px;
+      text-align: center;
+      position: relative;
+      box-shadow: var(--shadow-deep), var(--glow-gold);
+      overflow: hidden;
+    }
+
+    .closing-card::before {
+      content: '⚜';
+      position: absolute;
+      font-size: 240px;
+      color: rgba(201,168,76,.04);
+      top: 50%; left: 50%;
+      transform: translate(-50%,-50%);
+    }
+
+    .closing-card .closing-arabic {
+      font-family: 'Scheherazade New', serif;
+      font-size: clamp(1.5rem, 4vw, 2.2rem);
+      color: var(--gold-bright);
+      line-height: 2;
+      text-shadow: 0 0 20px rgba(201,168,76,.5);
+      margin-bottom: 20px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .closing-card .closing-name {
+      font-family: 'Cinzel Decorative', serif;
+      font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+      color: var(--gold-bright);
+      text-shadow: 0 0 24px rgba(201,168,76,.6);
+      direction: ltr;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* ══════════════════════════════════════
+       FOOTER
+    ══════════════════════════════════════ */
+    footer {
+      width: 100%;
+      text-align: center;
+      padding: 40px 20px 60px;
+      position: relative;
+      z-index: 2;
+    }
+
+    footer p {
+      font-family: 'Cinzel', serif;
+      font-size: .65rem;
+      letter-spacing: 3px;
+      color: rgba(201,168,76,.35);
+      direction: ltr;
+      text-transform: uppercase;
+    }
+
+    footer .heart { color: var(--crimson); animation: heartbeat 1.5s ease infinite; display: inline-block; }
+
+    @keyframes heartbeat {
+      0%, 100% { transform: scale(1); }
+      14% { transform: scale(1.35); }
+      28% { transform: scale(1); }
+      42% { transform: scale(1.2); }
+    }
+
+    .github-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 14px;
+      padding: 10px 26px;
+      background: rgba(201,168,76,.07);
+      border: 1px solid rgba(201,168,76,.2);
+      border-radius: 2px;
+      color: rgba(201,168,76,.5);
+      text-decoration: none;
+      font-family: 'Cinzel', serif;
+      font-size: .62rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      transition: all .3s;
+      direction: ltr;
+    }
+
+    .github-link:hover {
+      border-color: var(--gold);
+      color: var(--gold-bright);
+      box-shadow: 0 0 20px rgba(201,168,76,.2);
+    }
+
+    /* ══════════════════════════════════════
+       TOAST
+    ══════════════════════════════════════ */
+    .toast {
+      position: fixed;
+      bottom: 28px;
+      left: 50%;
+      transform: translateX(-50%) translateY(90px);
+      background: linear-gradient(135deg, rgba(45,10,62,.95), rgba(26,10,46,.98));
+      border: 1px solid var(--gold);
+      border-radius: 2px;
+      padding: 12px 28px;
+      color: var(--gold-bright);
+      font-family: 'Cinzel', serif;
+      font-size: .72rem;
+      letter-spacing: 2px;
+      z-index: 9999;
+      transition: transform .4s cubic-bezier(.22,1,.36,1);
+      pointer-events: none;
+      direction: ltr;
+      text-transform: uppercase;
+      box-shadow: var(--glow-gold);
+    }
+
+    .toast.show { transform: translateX(-50%) translateY(0); }
+
+    /* ══════════════════════════════════════
+       SCROLL REVEAL
+    ══════════════════════════════════════ */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity .75s ease, transform .75s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ══════════════════════════════════════
+       MECCA SILHOUETTE
+    ══════════════════════════════════════ */
+    .mecca-banner {
+      width: 100%;
+      overflow: hidden;
+      position: relative;
+      height: 140px;
+      background: linear-gradient(180deg, transparent 0%, rgba(201,168,76,.05) 100%);
+    }
+
+    .mecca-svg {
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(800px, 100%);
+      opacity: .55;
+    }
+
+    /* ══════════════════════════════════════
+       RESPONSIVE
+    ══════════════════════════════════════ */
+    @media (max-width: 640px) {
+      .scroll-card, .arafah-card, .closing-card { padding: 30px 24px; }
+      .adkar-card { padding: 28px 26px; }
+      .tasbeeh-ring { width: 150px; height: 150px; }
+    }
+  </style>
+</head>
+<body>
+
+<canvas id="canvas-bg"></canvas>
+<div class="toast" id="toast">✦ Copied</div>
+
+<div class="wrapper">
+
+  <!-- ══════════════ HERO ══════════════ -->
+  <div class="hero" id="home">
+
+    <!-- Royal crown SVG -->
+    <div class="crown-wrap">
+      <svg class="crown-svg" viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="crownGold" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%"   stop-color="#f0d080"/>
+            <stop offset="40%"  stop-color="#c9a84c"/>
+            <stop offset="100%" stop-color="#7a6020"/>
+          </linearGradient>
+          <filter id="crownGlow">
+            <feGaussianBlur stdDeviation="3" result="b"/>
+            <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+          </filter>
+        </defs>
+        <!-- Base band -->
+        <rect x="15" y="82" width="170" height="22" rx="3" fill="url(#crownGold)" filter="url(#crownGlow)"/>
+        <!-- Left spike -->
+        <polygon points="25,82 38,30 51,82" fill="url(#crownGold)" filter="url(#crownGlow)"/>
+        <!-- Left mid spike -->
+        <polygon points="55,82 72,48 89,82" fill="url(#crownGold)" filter="url(#crownGlow)"/>
+        <!-- Center spike (tallest) -->
+        <polygon points="85,82 100,10 115,82" fill="url(#crownGold)" filter="url(#crownGlow)"/>
+        <!-- Right mid spike -->
+        <polygon points="111,82 128,48 145,82" fill="url(#crownGold)" filter="url(#crownGlow)"/>
+        <!-- Right spike -->
+        <polygon points="149,82 162,30 175,82" fill="url(#crownGold)" filter="url(#crownGlow)"/>
+        <!-- Gems -->
+        <circle cx="38"  cy="32" r="6" fill="#c41e3a" filter="url(#crownGlow)"/>
+        <circle cx="100" cy="12" r="8" fill="#4a90d9" filter="url(#crownGlow)"/>
+        <circle cx="162" cy="32" r="6" fill="#2ecc71" filter="url(#crownGlow)"/>
+        <!-- Gem highlights -->
+        <circle cx="36"  cy="30" r="2.5" fill="rgba(255,255,255,.5)"/>
+        <circle cx="98"  cy="10" r="3"   fill="rgba(255,255,255,.5)"/>
+        <circle cx="160" cy="30" r="2.5" fill="rgba(255,255,255,.5)"/>
+        <!-- Band dots -->
+        <circle cx="60"  cy="93" r="5" fill="#f0d080"/>
+        <circle cx="100" cy="93" r="5" fill="#f0d080"/>
+        <circle cx="140" cy="93" r="5" fill="#f0d080"/>
+        <!-- Fleur-de-lis top -->
+        <path d="M100 20 Q95 14 98 10 Q100 8 102 10 Q105 14 100 20Z" fill="#ffe49e"/>
+      </svg>
+    </div>
+
+    <div class="royal-line"><span>✦ ✦ ✦</span></div>
+
+    <h1 class="royal-title">عيد الأضحى المبارك</h1>
+    <p class="royal-sub">Eid Al-Adha Mubarak &nbsp;·&nbsp; 1446 H</p>
+
+    <!-- Princess Badge -->
+    <div class="princess-badge">
+      <div class="name-block">
+        <span class="label">For the Honoured</span>
+        <span class="name">Dr. Safae Rkibi</span>
+      </div>
+    </div>
+
+    <!-- Main Message -->
+    <div class="filigree-frame">
+      <div class="corner-br"></div>
+      <div class="corner-bl"></div>
+      <div class="scroll-card">
+        <p>
+          بمناسبة حلول عيد الأضحى المبارك،<br/>
+          أتمنى لكِ يا <span class="highlight">Dr. Safae Rkibi</span><br/>
+          عيداً مباركاً سعيداً مليئاً بالبهجة والبركة،<br/>
+          وكلَّ عامٍ وأنتِ بخيرٍ وعافية،<br/>
+          وتقبَّل الله منّا ومنكم صالح الأعمال 🤲
+        </p>
+        <div class="eid-adha-icons">
+          <span>🐑</span>
+          <span>🕋</span>
+          <span>🌙</span>
+          <span>☪️</span>
+          <span>🌹</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-cue" onclick="document.getElementById('adkar').scrollIntoView({behavior:'smooth'})">
+      <span class="cue-text">Scroll · الأذكار والدعاء</span>
+      <span class="cue-arrow">⬇</span>
+    </div>
+  </div>
+
+  <!-- ══════════ TAKBEER MARQUEE ══════════ -->
+  <div class="takbeer-banner">
+    <div class="takbeer-scroll">
+      <span>الله أكبر &nbsp;·&nbsp; الله أكبر &nbsp;·&nbsp; لا إله إلا الله &nbsp;·&nbsp; الله أكبر &nbsp;·&nbsp; الله أكبر &nbsp;·&nbsp; وَلِلَّهِ الْحَمْدُ &nbsp;&nbsp;⚜&nbsp;&nbsp;</span>
+      <span>الله أكبر &nbsp;·&nbsp; الله أكبر &nbsp;·&nbsp; لا إله إلا الله &nbsp;·&nbsp; الله أكبر &nbsp;·&nbsp; الله أكبر &nbsp;·&nbsp; وَلِلَّهِ الْحَمْدُ &nbsp;&nbsp;⚜&nbsp;&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- ══════════ MECCA SILHOUETTE ══════════ -->
+  <div class="mecca-banner">
+    <svg class="mecca-svg" viewBox="0 0 900 140" xmlns="http://www.w3.org/2000/svg" fill="none">
+      <!-- Kaaba -->
+      <rect x="390" y="40" width="120" height="100" fill="#c9a84c" opacity=".9"/>
+      <rect x="390" y="40" width="120" height="20" fill="#7a6020"/>
+      <!-- Kiswah line -->
+      <rect x="390" y="55" width="120" height="3" fill="#f0d080" opacity=".6"/>
+      <!-- Door -->
+      <rect x="437" y="100" width="26" height="40" fill="#7a6020"/>
+      <!-- Left minaret tall -->
+      <rect x="310" y="0"  width="18" height="140" fill="#b09040"/>
+      <polygon points="310,0 319,−20 328,0" fill="#c9a84c"/>
+      <rect x="306" y="35" width="26" height="8" fill="#c9a84c"/>
+      <!-- Left minaret short -->
+      <rect x="346" y="30" width="14" height="110" fill="#a08030"/>
+      <polygon points="346,30 353,12 360,30" fill="#c9a84c"/>
+      <!-- Right minaret tall -->
+      <rect x="572" y="0"  width="18" height="140" fill="#b09040"/>
+      <polygon points="572,0 581,−20 590,0" fill="#c9a84c"/>
+      <rect x="568" y="35" width="26" height="8" fill="#c9a84c"/>
+      <!-- Right minaret short -->
+      <rect x="540" y="30" width="14" height="110" fill="#a08030"/>
+      <polygon points="540,30 547,12 554,30" fill="#c9a84c"/>
+      <!-- Colonnades left -->
+      <rect x="200" y="70" width="8"  height="70" fill="#8a7030"/>
+      <rect x="224" y="70" width="8"  height="70" fill="#8a7030"/>
+      <rect x="248" y="70" width="8"  height="70" fill="#8a7030"/>
+      <rect x="272" y="70" width="8"  height="70" fill="#8a7030"/>
+      <rect x="196" y="66" width="90" height="8" fill="#a08030"/>
+      <!-- Colonnades right -->
+      <rect x="692" y="70" width="8"  height="70" fill="#8a7030"/>
+      <rect x="668" y="70" width="8"  height="70" fill="#8a7030"/>
+      <rect x="644" y="70" width="8"  height="70" fill="#8a7030"/>
+      <rect x="620" y="70" width="8"  height="70" fill="#8a7030"/>
+      <rect x="614" y="66" width="90" height="8" fill="#a08030"/>
+      <!-- Hills/crowd ground -->
+      <ellipse cx="450" cy="145" rx="450" ry="20" fill="#7a6020" opacity=".4"/>
+      <!-- Golden glow under Kaaba -->
+      <ellipse cx="450" cy="140" rx="80" ry="10" fill="#c9a84c" opacity=".3"/>
+      <!-- Crescent on Kaaba -->
+      <text x="444" y="35" font-size="18" fill="#f0d080" font-family="serif">☪</text>
+    </svg>
+  </div>
+
+  <!-- ══════════ EID AL-ADHA INFO ══════════ -->
+  <section id="adha-info" style="padding-top:60px;">
+    <div class="sec-header reveal">
+      <h2>عيد الأضحى المبارك</h2>
+      <span class="en-sub">The Blessed Festival of Sacrifice</span>
+      <span class="ornament">⚜ ✦ ⚜</span>
+    </div>
+
+    <div class="adha-grid">
+      <div class="adha-fact reveal">
+        <span class="fact-icon">🐑</span>
+        <h3>الأضحية</h3>
+        <p>The sacrifice of a sheep, cow or camel in commemoration of Ibrahim (AS) and his willingness to sacrifice his son for the sake of Allah.</p>
+      </div>
+      <div class="adha-fact reveal">
+        <span class="fact-icon">🕋</span>
+        <h3>يوم عرفة</h3>
+        <p>The Day of Arafah is the greatest day of the year. Pilgrims gather on Mount Arafah seeking forgiveness and closeness to Allah.</p>
+      </div>
+      <div class="adha-fact reveal">
+        <span class="fact-icon">🤲</span>
+        <h3>تكبيرات العيد</h3>
+        <p>Muslims recite the Takbeer from the Fajr of Arafah until the last days of Tashreeq: الله أكبر الله أكبر لا إله إلا الله الله أكبر وللَّه الحمد.</p>
+      </div>
+      <div class="adha-fact reveal">
+        <span class="fact-icon">🌙</span>
+        <h3>صيام عرفة</h3>
+        <p>Fasting on the Day of Arafah (9th Dhul Hijjah) expiates the sins of the previous and coming year for those not performing Hajj.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ DU'A ARAFAH ══════════ -->
+  <section id="dua-arafah">
+    <div class="sec-header reveal">
+      <h2>دعاء يوم عرفة</h2>
+      <span class="en-sub">Du'a of the Day of Arafah</span>
+      <span class="ornament">⚜ ✦ ⚜</span>
+    </div>
+
+    <!-- Main Arafah Du'a -->
+    <div class="arafah-card reveal" id="dhikr-arafah"
+         data-text="لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ">
+      <div class="filigree-frame" style="width:100%">
+        <div class="corner-br"></div><div class="corner-bl"></div>
+        <p class="arafah-main">
+          لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ،<br/>
+          لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ<br/>
+          وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ
+        </p>
+      </div>
+      <p class="card-latin" style="text-align:center; margin-top:16px;">
+        Lā ilāha illallāhu waḥdahu lā sharīka lah, lahul mulku walahul ḥamdu wahuwa ʿalā kulli shay'in qadīr
+      </p>
+      <p class="card-meaning" style="text-align:center; border-top:1px solid rgba(120,200,80,.2); padding-top:14px; margin-top:10px;">
+        None has the right to be worshipped except Allah, alone, without partner. To Him belongs all sovereignty and praise, and He is over all things omnipotent.
+      </p>
+      <p class="arafah-hadith">
+        « The best du'a is the du'a of the Day of Arafah. »<br/>
+        — Prophet Muhammad ﷺ  (Tirmidhi, Sahih)
+      </p>
+      <div style="display:flex; justify-content:center; gap:12px; margin-top:20px; flex-wrap:wrap;">
+        <div class="card-repeat">🔁 Repeat throughout Arafah</div>
+        <button class="copy-btn" style="position:static;" onclick="copyDhikr(this,'arafah')">✦ Copy</button>
+      </div>
+    </div>
+
+    <!-- Second Arafah Du'a -->
+    <div class="adkar-card reveal" id="dhikr-arafah2"
+         style="border-color:rgba(120,200,80,.25); background:linear-gradient(145deg,rgba(20,50,10,.6),rgba(13,1,24,.7));"
+         data-text="اللَّهُمَّ لَكَ الْحَمْدُ كَالَّذِي نَقُولُ وَخَيْرًا مِمَّا نَقُولُ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ وَوَسْوَسَةِ الصَّدْرِ وَشَتَاتِ الْأَمْرِ">
+      <div class="card-badge">🤲 Arafah Du'a</div>
+      <p class="card-arabic">
+        اللَّهُمَّ لَكَ الْحَمْدُ كَالَّذِي نَقُولُ وَخَيْرًا مِمَّا نَقُولُ،<br/>
+        اللَّهُمَّ لَكَ صَلَاتِي وَنُسُكِي وَمَحْيَايَ وَمَمَاتِي،<br/>
+        وَإِلَيْكَ مَآبِي وَلَكَ رَبِّي تُرَاثِي،<br/>
+        اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ<br/>
+        وَوَسْوَسَةِ الصَّدْرِ وَشَتَاتِ الْأَمْرِ
+      </p>
+      <p class="card-latin">Allāhumma lakal ḥamdu kalladhī naqūlu wa khayran mimmā naqūl…</p>
+      <p class="card-meaning">O Allah, to You belongs all praise as we say and better than what we say. O Allah, my prayer, my sacrifice, my life and my death are all for You… I seek Your refuge from the punishment of the grave, the whispers of the chest, and the scattering of affairs.</p>
+      <div class="card-repeat">🔁 Day of Arafah</div>
+      <button class="copy-btn" onclick="copyDhikr(this,'arafah2')">✦ Copy</button>
+    </div>
+  </section>
+
+  <!-- ══════════ ADKAR ══════════ -->
+  <section id="adkar">
+    <div class="sec-header reveal">
+      <h2>أذكار الصباح والمساء</h2>
+      <span class="en-sub">Morning &amp; Evening Remembrance</span>
+      <span class="ornament">⚜ ✦ ⚜</span>
+    </div>
+
+    <div class="adkar-grid">
+
+      <!-- 1 -->
+      <div class="adkar-card reveal" id="dhikr-1"
+           data-text="أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ وَالْحَمْدُ لِلَّهِ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ">
+        <span class="card-num">I</span>
+        <div class="card-badge">🌅 Morning Dhikr</div>
+        <p class="card-arabic">
+          أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ،<br/>
+          لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ،<br/>
+          لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ
+        </p>
+        <p class="card-latin">Aṣbaḥnā wa aṣbaḥal mulku lillāh, walḥamdu lillāh, lā ilāha illallāhu waḥdahu lā sharīka lah…</p>
+        <p class="card-meaning">We have entered the morning and the entire kingdom belongs to Allah. Praise is to Allah. None has the right to be worshipped except Allah, alone, without partner.</p>
+        <div class="card-repeat">🔁 1× Morning</div>
+        <button class="copy-btn" onclick="copyDhikr(this,'1')">✦ Copy</button>
+      </div>
+
+      <!-- 2 -->
+      <div class="adkar-card reveal" id="dhikr-2"
+           data-text="اللَّهُمَّ بِكَ أَصْبَحْنَا وَبِكَ أَمْسَيْنَا وَبِكَ نَحْيَا وَبِكَ نَمُوتُ وَإِلَيْكَ النُّشُورُ">
+        <span class="card-num">II</span>
+        <div class="card-badge">🌅 Morning Dhikr</div>
+        <p class="card-arabic">
+          اللَّهُمَّ بِكَ أَصْبَحْنَا وَبِكَ أَمْسَيْنَا<br/>
+          وَبِكَ نَحْيَا وَبِكَ نَمُوتُ وَإِلَيْكَ النُّشُورُ
+        </p>
+        <p class="card-latin">Allāhumma bika aṣbaḥnā wa bika amsaynā wa bika naḥyā wa bika namūtu wa ilaykan nushūr</p>
+        <p class="card-meaning">O Allah, by You we enter the morning, by You we enter the evening; by You we live, by You we die, and to You is the resurrection.</p>
+        <div class="card-repeat">🔁 1× Morning &amp; Evening</div>
+        <button class="copy-btn" onclick="copyDhikr(this,'2')">✦ Copy</button>
+      </div>
+
+      <!-- 3 – Sayyidul Istighfar -->
+      <div class="adkar-card reveal" id="dhikr-3"
+           data-text="اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ خَلَقْتَنِي وَأَنَا عَبْدُكَ وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ وَأَبُوءُ بِذَنْبِي فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ">
+        <span class="card-num">III</span>
+        <div class="card-badge">👑 Sayyidul Istighfar</div>
+        <p class="card-arabic">
+          اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ،<br/>
+          خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ،<br/>
+          أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ،<br/>
+          أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ وَأَبُوءُ بِذَنْبِي،<br/>
+          فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ
+        </p>
+        <p class="card-latin">Allāhumma anta Rabbī lā ilāha illā anta, khalaqtanī wa anā ʿabduka, wa anā ʿalā ʿahdika wa waʿdika mastaṭaʿtu…</p>
+        <p class="card-meaning">O Allah, You are my Lord. None has the right to be worshipped except You. You created me and I am Your servant… Forgive me, for none forgives sins except You. — Master of Seeking Forgiveness (Sayyidul Istighfar)</p>
+        <div class="card-repeat">🔁 1× Morning &amp; Evening</div>
+        <button class="copy-btn" onclick="copyDhikr(this,'3')">✦ Copy</button>
+      </div>
+
+      <!-- 4 -->
+      <div class="adkar-card reveal" id="dhikr-4"
+           data-text="سُبْحَانَ اللَّهِ وَبِحَمْدِهِ">
+        <span class="card-num">IV</span>
+        <div class="card-badge">🌟 Tasbih</div>
+        <p class="card-arabic">سُبْحَانَ اللَّهِ وَبِحَمْدِهِ</p>
+        <p class="card-latin">Subḥānallāhi wa biḥamdih</p>
+        <p class="card-meaning">Glory be to Allah and praise be to Him. Whoever says this 100 times a day will have his sins forgiven even if they are like the foam of the sea.</p>
+        <div class="card-repeat">🔁 100×</div>
+        <button class="copy-btn" onclick="copyDhikr(this,'4')">✦ Copy</button>
+      </div>
+
+      <!-- 5 – Ayat al-Kursi -->
+      <div class="adkar-card reveal" id="dhikr-5"
+           data-text="اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ">
+        <span class="card-num">V</span>
+        <div class="card-badge">📖 Ayat Al-Kursi</div>
+        <p class="card-arabic">
+          ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ ۚ<br/>
+          لَا تَأْخُذُهُۥ سِنَةٌ وَلَا نَوْمٌ ۚ<br/>
+          لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ<br/>
+          مَن ذَا ٱلَّذِى يَشْفَعُ عِندَهُۥٓ إِلَّا بِإِذْنِهِۦ ۚ<br/>
+          يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ<br/>
+          وَسِعَ كُرْسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ<br/>
+          وَهُوَ ٱلْعَلِىُّ ٱلْعَظِيمُ
+        </p>
+        <p class="card-latin">Allāhu lā ilāha illā huwal-ḥayyul-qayyūm… (Surah Al-Baqarah: 255)</p>
+        <p class="card-meaning">The Verse of the Throne — Allah's greatest verse in the Quran. Whoever recites it after every obligatory prayer, nothing will prevent him from entering Paradise except death.</p>
+        <div class="card-repeat">🔁 After every prayer</div>
+        <button class="copy-btn" onclick="copyDhikr(this,'5')">✦ Copy</button>
+      </div>
+
+      <!-- 6 – Evening protection -->
+      <div class="adkar-card reveal" id="dhikr-6"
+           data-text="أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ">
+        <span class="card-num">VI</span>
+        <div class="card-badge">🌙 Evening Protection</div>
+        <p class="card-arabic">أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ</p>
+        <p class="card-latin">Aʿūdhu bikalimātillāhit-tāmmāti min sharri mā khalaq</p>
+        <p class="card-meaning">I seek refuge in the perfect words of Allah from the evil of what He has created. Recited 3 times at evening grants complete protection until morning.</p>
+        <div class="card-repeat">🔁 3× Evening</div>
+        <button class="copy-btn" onclick="copyDhikr(this,'6')">✦ Copy</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════ TASBEEH COUNTER – INFINITE ══════════ -->
+  <section class="tasbeeh-wrap" id="tasbeeh">
+    <div class="sec-header reveal">
+      <h2>مسبحة رقمية</h2>
+      <span class="en-sub">Infinite Dhikr Counter</span>
+      <span class="ornament">⚜ ✦ ⚜</span>
+    </div>
+
+    <div class="reveal">
+
+      <!-- Dhikr selector -->
+      <div class="tasbeeh-controls" style="margin-bottom:28px;">
+        <select id="dhikr-select" onchange="changeDhikr()">
+          <option value="سُبْحَانَ اللَّهِ">سبحان الله</option>
+          <option value="الْحَمْدُ لِلَّهِ">الحمد لله</option>
+          <option value="اللَّهُ أَكْبَرُ">الله أكبر</option>
+          <option value="لَا إِلَهَ إِلَّا اللَّهُ">لا إله إلا الله</option>
+          <option value="اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ">الصلاة على النبي ﷺ</option>
+          <option value="أَسْتَغْفِرُ اللَّهَ">أستغفر الله</option>
+        </select>
+      </div>
+
+      <!-- Current dhikr word -->
+      <p class="tasbeeh-word" id="tasbeeh-word">سُبْحَانَ اللَّهِ</p>
+
+      <!-- Giant tap button -->
+      <div class="tasbeeh-ring">
+        <svg class="tasbeeh-svg" viewBox="0 0 260 260">
+          <circle class="tasbeeh-circle-deco" cx="130" cy="130" r="122"/>
+          <circle class="tasbeeh-circle-deco" cx="130" cy="130" r="108"
+            stroke-dasharray="6 10" stroke-opacity=".5"/>
+        </svg>
+        <button class="tasbeeh-btn" id="tasbeeh-btn"
+                onclick="incrementTasbeeh()"
+                ontouchstart="handleTouch(event)">
+          <span class="tasbeeh-num" id="tasbeeh-count">0</span>
+          <span class="tasbeeh-tap">اضغط</span>
+        </button>
+      </div>
+
+      <!-- Milestone chips -->
+      <div class="milestone-chips" id="milestone-chips">
+        <span class="m-chip" data-val="33">33</span>
+        <span class="m-chip" data-val="66">66</span>
+        <span class="m-chip" data-val="99">99</span>
+        <span class="m-chip" data-val="100">100</span>
+        <span class="m-chip" data-val="500">500</span>
+        <span class="m-chip" data-val="1000">1000</span>
+      </div>
+
+      <!-- Reset button & total -->
+      <div class="tasbeeh-controls" style="margin-top:22px;">
+        <button onclick="resetTasbeeh()">↺ Reset</button>
+      </div>
+
+      <p class="total-info" id="total-info">Total: 0</p>
+    </div>
+  </section>
+
+  <!-- ══════════ CLOSING CARD ══════════ -->
+  <section id="closing" style="padding-bottom:20px;">
+    <div class="filigree-frame reveal">
+      <div class="corner-br"></div><div class="corner-bl"></div>
+      <div class="closing-card">
+        <p class="closing-arabic">
+          تَقَبَّلَ اللَّهُ مِنَّا وَمِنكُم 🌙<br/>
+          وكلُّ عامٍ وأنتِ بخير
+        </p>
+        <div class="divider-ornate">⚜ &nbsp; ✦ &nbsp; ⚜</div>
+        <span class="closing-name">Dr. Safae Rkibi</span>
+        <p style="font-family:'IM Fell English',serif; font-style:italic; font-size:.9rem; color:rgba(201,168,76,.55); margin-top:14px; direction:ltr;">
+          Bārakallāhu fīki &nbsp;—&nbsp; بارك الله فيكِ
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="royal-line" style="margin-bottom:18px;"><span>✦ ✦ ✦</span></div>
+    <p>Made with <span class="heart">♥</span> for Dr. Safae Rkibi &nbsp;·&nbsp; Eid Al-Adha 1446 H</p>
+    <a class="github-link" href="https://github.com" target="_blank" rel="noopener">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.08 1.85 1.24 1.85 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23A11.5 11.5 0 0 1 12 6.8c1.02.005 2.05.14 3.01.4 2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/>
+      </svg>
+      Deploy on GitHub Pages
+    </a>
+  </footer>
+
+</div><!-- /wrapper -->
+
+<script>
+/* ══════════════════════════
+   STARS + FLOATING PARTICLES
+══════════════════════════ */
+(function(){
+  const canvas = document.getElementById('canvas-bg');
+  const ctx = canvas.getContext('2d');
+  let W, H, stars = [], sparks = [];
+
+  function resize(){
+    W = canvas.width  = window.innerWidth;
+    H = canvas.height = document.body.scrollHeight;
+    stars = [];
+    for(let i=0;i<250;i++){
+      stars.push({
+        x: Math.random()*W, y: Math.random()*H,
+        r: Math.random()*1.4+.2,
+        a: Math.random(), spd: Math.random()*.006+.002,
+        dir: Math.random()>.5?1:-1
+      });
+    }
+  }
+
+  function draw(){
+    ctx.clearRect(0,0,W,H);
+    stars.forEach(s=>{
+      s.a += s.spd*s.dir;
+      if(s.a>=1||s.a<=0) s.dir*=-1;
+      ctx.beginPath();
+      ctx.arc(s.x,s.y,s.r,0,Math.PI*2);
+      ctx.fillStyle=`rgba(201,168,76,${s.a*.8})`;
+      ctx.fill();
+    });
+    requestAnimationFrame(draw);
+  }
+
+  window.addEventListener('resize', resize);
+  resize(); draw();
+
+  /* Floating particles */
+  const colors=['#c9a84c','#f0d080','#7a6020','#ffe49e','#e8c96e'];
+  for(let i=0;i<24;i++){
+    const el=document.createElement('div');
+    el.className='particle';
+    const sz=Math.random()*7+2;
+    const shapes=['50%','2px','0'];
+    el.style.cssText=`
+      width:${sz}px;height:${sz}px;
+      left:${Math.random()*100}vw;
+      background:${colors[Math.floor(Math.random()*colors.length)]};
+      border-radius:${shapes[Math.floor(Math.random()*shapes.length)]};
+      animation-duration:${Math.random()*14+7}s;
+      animation-delay:${Math.random()*12}s;
+    `;
+    document.body.appendChild(el);
+  }
+})();
+
+/* ══════════════════════════
+   MOUSE GLOW ON CARDS
+══════════════════════════ */
+document.querySelectorAll('.adkar-card').forEach(card=>{
+  card.addEventListener('mousemove',e=>{
+    const r=card.getBoundingClientRect();
+    card.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');
+    card.style.setProperty('--my',((e.clientY-r.top)/r.height*100)+'%');
+  });
+});
+
+/* ══════════════════════════
+   SCROLL REVEAL
+══════════════════════════ */
+const obs = new IntersectionObserver(entries=>{
+  entries.forEach((e,i)=>{
+    if(e.isIntersecting){
+      setTimeout(()=>e.target.classList.add('visible'), i*90);
+      obs.unobserve(e.target);
+    }
+  });
+},{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+
+/* ══════════════════════════
+   COPY DHIKR
+══════════════════════════ */
+function copyDhikr(btn, id){
+  const card=document.getElementById('dhikr-'+id);
+  const text=card.dataset.text;
+  navigator.clipboard.writeText(text).then(()=>{
+    btn.textContent='✓ Copied';
+    btn.classList.add('copied');
+    showToast('✦ Dhikr Copied to Clipboard');
+    setTimeout(()=>{ btn.textContent='✦ Copy'; btn.classList.remove('copied'); },2200);
+  }).catch(()=>showToast('Please copy manually'));
+}
+
+/* ══════════════════════════
+   TOAST
+══════════════════════════ */
+function showToast(msg){
+  const t=document.getElementById('toast');
+  t.textContent=msg;
+  t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'),2800);
+}
+
+/* ══════════════════════════
+   TASBEEH COUNTER — INFINITE
+══════════════════════════ */
+let count = 0;
+const MILESTONES = [33, 66, 99, 100, 200, 300, 500, 1000];
+const MILESTONE_MSGS = {
+  33:   '✦ سبحان الله — ٣٣',
+  66:   '✦ الحمد لله — ٦٦',
+  99:   '✦ الله أكبر — ٩٩',
+  100:  '✦ لا إله إلا الله — ١٠٠',
+  200:  '✦ ما شاء الله — ٢٠٠',
+  300:  '✦ باركَ الله فيكِ — ٣٠٠',
+  500:  '✦ سبحان الله وبحمده — ٥٠٠',
+  1000: '✦ ألف مرة — الله أكبر 🌙'
+};
+
+function handleTouch(e) {
+  // prevent ghost mouse click on iPhone
+  e.preventDefault();
+  incrementTasbeeh();
+}
+
+function incrementTasbeeh() {
+  count++;
+
+  const numEl  = document.getElementById('tasbeeh-count');
+  const btn    = document.getElementById('tasbeeh-btn');
+  const totEl  = document.getElementById('total-info');
+
+  // Update number
+  numEl.textContent = count;
+  totEl.textContent = 'Total: ' + count;
+
+  // Bump animation on number
+  numEl.classList.remove('bump');
+  void numEl.offsetWidth; // reflow trick
+  numEl.classList.add('bump');
+  setTimeout(() => numEl.classList.remove('bump'), 100);
+
+  // Tap press feedback
+  btn.classList.add('tapped');
+  setTimeout(() => btn.classList.remove('tapped'), 110);
+
+  // Update milestone chips
+  document.querySelectorAll('.m-chip').forEach(chip => {
+    if (parseInt(chip.dataset.val) <= count) chip.classList.add('reached');
+  });
+
+  // Milestone celebrations
+  if (MILESTONE_MSGS[count]) {
+    showToast(MILESTONE_MSGS[count]);
+    btn.classList.add('milestone');
+    setTimeout(() => btn.classList.remove('milestone'), 700);
+  }
+}
+
+function resetTasbeeh() {
+  count = 0;
+  document.getElementById('tasbeeh-count').textContent = '0';
+  document.getElementById('total-info').textContent = 'Total: 0';
+  document.querySelectorAll('.m-chip').forEach(c => c.classList.remove('reached'));
+}
+
+function changeDhikr() {
+  const sel = document.getElementById('dhikr-select');
+  const wordEl = document.getElementById('tasbeeh-word');
+  wordEl.style.opacity = '0';
+  setTimeout(() => {
+    wordEl.textContent = sel.value;
+    wordEl.style.opacity = '1';
+  }, 200);
+  resetTasbeeh();
+}
+
+/* Space bar shortcut (desktop) */
+document.addEventListener('keydown', e => {
+  if (e.code === 'Space') {
+    const sec = document.getElementById('tasbeeh');
+    const r   = sec.getBoundingClientRect();
+    if (r.top < window.innerHeight && r.bottom > 0) {
+      e.preventDefault();
+      incrementTasbeeh();
+    }
+  }
+});
+</script>
+</body>
+</html>
